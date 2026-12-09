@@ -15,18 +15,18 @@
   <div id="nav-placeholder"></div>
 
   <!-- HERO -->
-  <section class="hero" style="background:url('https://images.unsplash.com/photo-1612547095231-b90bf0ea47af?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;">
-    <div class="hero-content" style="display:flex;align-items:center;gap:clamp(32px,5vw,72px);">
+  <section class="hero" style="background:url('https://images.unsplash.com/photo-1517835797465-ac2216c77362?q=80&w=1600&auto=format&fit=crop') center 40%/cover no-repeat;">
+    <!-- gradient overlay: heavier on left (text), fades right (logo + scene) -->
+    <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(0,6,25,.85) 0%,rgba(0,8,30,.68) 45%,rgba(0,5,18,.28) 100%);z-index:1;pointer-events:none;"></div>
+    <div class="hero-content" style="position:relative;z-index:2;display:flex;align-items:center;gap:clamp(32px,5vw,80px);">
 
       <!-- Left: text -->
       <div style="flex:1;min-width:0;">
-        <img src="logos/inged_transparent.png" alt="INGED"
-             style="height:clamp(72px,9.5vw,124px);opacity:.82;margin-bottom:16px;">
-        <div class="hero-tag">Est. 1995 &mdash; Ankara, Turkey</div>
+        <div class="hero-tag" style="letter-spacing:.14em;opacity:.75;">Est. 1995 &mdash; Ankara, Turkey</div>
         <h1 style="font-size:clamp(3.5rem,9vw,6.5rem);letter-spacing:-.02em;line-height:1;margin-bottom:16px;max-width:none;">INGED</h1>
         <div style="display:flex;align-items:center;gap:14px;margin-bottom:32px;">
           <div style="width:36px;height:2px;background:rgba(255,255,255,.35);flex-shrink:0;border-radius:2px;"></div>
-          <span style="font-family:'Open Sans',sans-serif;font-style:italic;font-size:clamp(1rem,2vw,1.25rem);color:rgba(255,255,255,.72);font-weight:400;letter-spacing:.02em;">Together we stand!</span>
+          <span style="font-family:'Open Sans',sans-serif;font-style:italic;font-size:clamp(1rem,2vw,1.2rem);color:rgba(255,255,255,.70);font-weight:400;letter-spacing:.02em;">Together we stand!</span>
         </div>
         <p class="hero-subtitle">INGED is the professional association for English language teachers and educators in Turkey &mdash; connecting practitioners, supporting research, and raising the standards of ELT nationwide.</p>
         <div class="btn-group">
@@ -35,6 +35,12 @@
         </div>
       </div>
 
+      <!-- Right: logo -->
+      <div style="flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+        <img src="logos/inged_transparent.png" alt="INGED"
+             style="height:clamp(150px,19vw,240px);opacity:.92;
+                    filter:drop-shadow(0 8px 40px rgba(0,0,0,.55)) drop-shadow(0 2px 10px rgba(0,0,0,.35));">
+      </div>
 
     </div>
   </section>
